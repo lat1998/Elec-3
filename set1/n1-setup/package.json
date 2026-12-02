@@ -1,0 +1,20 @@
+{
+  "name": "marvin-n1-practice",
+  "version": "1.0.0",
+  "description": "Marvin ELEC 3: simple npm validator example",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "format": "prettier --write index.js"
+  },
+  "keywords": [],
+  "author": "Marvin [ADD YOUR FULL NAME]",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "validator": "^13.15.35"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.1"
+  }
+}
