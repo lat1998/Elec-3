@@ -1,0 +1,4 @@
+Marvin [ADD YOUR FULL NAME] | IV-BSIT C
+
+Middleware
+Middleware is reusable processing placed ahead of the endpoint code. Marvin's logger records when a request arrived and which method and URL it used. Its next() calls prepareJson. prepareJson runs contentType to set application/json. Another next() then calls goToRoute, which processes the course endpoint. The response travels back to the client after the route finishes. This keeps logging and header preparation separate from the course operations.
